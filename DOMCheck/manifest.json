@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Smart DOM Cleaner",
+  "version": "1.0.0",
+  "description": "Automatically finds and hides ad blocks using DOM heuristics. Works fully locally.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["utils.js","storage.js","content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

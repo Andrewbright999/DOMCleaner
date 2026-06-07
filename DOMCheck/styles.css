@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 10px; min-width: 260px; }
+.popup h2 { margin: 0 0 8px 0; font-size: 16px; }
+.stats { margin-bottom: 8px; }
+.actions { display: flex; gap: 6px; flex-direction: column; }
+.actions button { padding: 6px; font-size: 13px; }
+.misc { margin-top: 8px; }
+.footer { margin-top: 10px; font-size: 11px; color: #666; }
